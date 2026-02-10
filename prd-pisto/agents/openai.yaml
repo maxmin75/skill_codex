@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD App/Web"
+  short_description: "Crea PRD in italiano per app e web"
+  default_prompt: "Usa $prd-pisto per redigere un PRD completo per una nuova app e web app."
